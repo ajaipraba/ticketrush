@@ -142,26 +142,68 @@ Populated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| AUTH-01..05 | TBD | Pending |
-| CATALOG-01..04 | TBD | Pending |
-| INV-01..04 | TBD | Pending |
-| RESV-01..05 | TBD | Pending |
-| QUEUE-01..03 | TBD | Pending |
-| CHKO-01..05 | TBD | Pending |
-| ORD-01..03 | TBD | Pending |
-| CANC-01..03 | TBD | Pending |
-| WAIT-01..03 | TBD | Pending |
-| NOTF-01..03 | TBD | Pending |
-| ORGD-01..03 | TBD | Pending |
-| ADMN-01..03 | TBD | Pending |
-| PLAT-01..08 | TBD | Pending |
-| FE-01..04 | TBD | Pending |
+| AUTH-01 | Phase 1 | Pending |
+| AUTH-02 | Phase 1 | Pending |
+| AUTH-03 | Phase 1 | Pending |
+| AUTH-04 | Phase 1 | Pending |
+| AUTH-05 | Phase 1 | Pending |
+| CATALOG-01 | Phase 2 | Pending |
+| CATALOG-02 | Phase 2 | Pending |
+| CATALOG-03 | Phase 2 | Pending |
+| CATALOG-04 | Phase 2 | Pending |
+| INV-01 | Phase 2 | Pending |
+| INV-02 | Phase 2 | Pending |
+| INV-03 | Phase 2 | Pending |
+| INV-04 | Phase 2 | Pending |
+| RESV-01 | Phase 3 | Pending |
+| RESV-02 | Phase 3 | Pending |
+| RESV-03 | Phase 3 | Pending |
+| RESV-04 | Phase 3 | Pending |
+| RESV-05 | Phase 3 | Pending |
+| QUEUE-01 | Phase 3 | Pending |
+| QUEUE-02 | Phase 3 | Pending |
+| QUEUE-03 | Phase 3 | Pending |
+| CHKO-01 | Phase 4 | Pending |
+| CHKO-02 | Phase 4 | Pending |
+| CHKO-03 | Phase 4 | Pending |
+| CHKO-04 | Phase 4 | Pending |
+| CHKO-05 | Phase 4 | Pending |
+| ORD-01 | Phase 4 | Pending |
+| ORD-02 | Phase 4 | Pending |
+| ORD-03 | Phase 4 | Pending |
+| CANC-01 | Phase 5 | Pending |
+| CANC-02 | Phase 5 | Pending |
+| CANC-03 | Phase 5 | Pending |
+| WAIT-01 | Phase 5 | Pending |
+| WAIT-02 | Phase 5 | Pending |
+| WAIT-03 | Phase 5 | Pending |
+| NOTF-01 | Phase 5 | Pending |
+| NOTF-02 | Phase 5 | Pending |
+| NOTF-03 | Phase 5 | Pending |
+| ORGD-01 | Phase 6 | Pending |
+| ORGD-02 | Phase 6 | Pending |
+| ORGD-03 | Phase 6 | Pending |
+| ADMN-01 | Phase 6 | Pending |
+| ADMN-02 | Phase 6 | Pending |
+| ADMN-03 | Phase 6 | Pending |
+| PLAT-01 | Phase 1 | Pending |
+| PLAT-02 | Phase 1 | Pending |
+| PLAT-03 | Phase 1 | Pending |
+| PLAT-04 | Phase 8 | Pending |
+| PLAT-05 | Phase 1 | Pending |
+| PLAT-06 | Phase 4 | Pending |
+| PLAT-07 | Phase 8 | Pending |
+| PLAT-08 | Phase 8 | Pending |
+| FE-01 | Phase 7 | Pending |
+| FE-02 | Phase 7 | Pending |
+| FE-03 | Phase 7 | Pending |
+| FE-04 | Phase 7 | Pending |
 
 **Coverage:**
-- v1 requirements: 54 total
-- Mapped to phases: 0 (pending roadmap creation)
-- Unmapped: 54 ⚠️ (expected — roadmap creation populates this table)
+- v1 requirements: 56 total (full enumeration of REQ-IDs above; corrected from the initial ~54 estimate)
+- Mapped to phases: 56/56 ✓
+- Unmapped: 0
 
 ---
 *Requirements defined: 2026-07-21*
-*Last updated: 2026-07-21 after initial definition*
+*Last updated: 2026-07-21 after roadmap creation (ROADMAP.md, 8 phases, 100% v1 coverage)*
