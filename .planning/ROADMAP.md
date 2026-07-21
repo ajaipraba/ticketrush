@@ -10,7 +10,7 @@ TicketRush is built as eight phases that move from a secured, routable foundatio
 - Integer phases (1, 2, 3): Planned milestone work
 - Decimal phases (2.1, 2.2): Urgent insertions (marked with INSERTED)
 
-- [ ] **Phase 1: Auth, RBAC & API Gateway Foundation** - JWT auth, RBAC, gateway routing, and a one-command Docker Compose dev environment.
+- [ ] **Phase 1: Auth, RBAC & API Gateway Foundation** - JWT auth, RBAC, gateway routing, and a one-command Docker Compose dev environment. (5 plans, 4 waves)
 - [ ] **Phase 2: Event Catalog & Organizer Inventory** - Organizer event/seat-map/pricing CRUD and cached buyer-facing browse/search.
 - [ ] **Phase 3: Seat Reservation & Admission Queue (Core Value)** - Zero-oversell seat holds proven under real concurrent load, plus fair admission queueing.
 - [ ] **Phase 4: Checkout, Payment Saga & Order Issuance** - Mock payment, orchestrated saga with compensation, idempotent booking, order history.
@@ -32,7 +32,12 @@ TicketRush is built as eight phases that move from a secured, routable foundatio
   3. A role-protected endpoint correctly allows/denies access per role (buyer vs organizer vs admin), and a refresh-token flow keeps a session alive without re-entering credentials.
   4. API Gateway routes authenticated requests to backend services; every service exposes Swagger/OpenAPI docs and a Spring Boot Actuator health endpoint (the convention established here is applied to every service added in later phases).
   5. The full local stack (Postgres, Redis, Kafka, auth-service, gateway) starts with a single `docker compose up`.
-**Plans**: TBD
+**Plans**: 5 plans (Walking Skeleton — MVP vertical slices, 4 waves)
+- [ ] 01-01-PLAN.md — Repo bootstrap, monorepo scaffold & one-command Docker Compose stack (Wave 1) [PLAT-02, PLAT-03, PLAT-05]
+- [ ] 01-02-PLAN.md — Buyer & organizer signup/login with RS256 JWT + JWKS (Wave 2) [AUTH-01, AUTH-02, AUTH-03]
+- [ ] 01-03-PLAN.md — Refresh-token rotation with reuse detection (Wave 3) [AUTH-05]
+- [ ] 01-04-PLAN.md — RBAC defense-in-depth: role-protected endpoint via @PreAuthorize (Wave 3) [AUTH-04]
+- [ ] 01-05-PLAN.md — API Gateway routing + JWKS validation + full-stack one-command up (Wave 4) [PLAT-01, PLAT-05, AUTH-03]
 
 ### Phase 2: Event Catalog & Organizer Inventory
 **Goal**: Organizers can build out an event's inventory (venue, seat map, pricing) and publish it; buyers can browse, search, and inspect published events entirely from cached reads.
@@ -130,7 +135,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Auth, RBAC & API Gateway Foundation | 0/TBD | Not started | - |
+| 1. Auth, RBAC & API Gateway Foundation | 0/5 | Not started | - |
 | 2. Event Catalog & Organizer Inventory | 0/TBD | Not started | - |
 | 3. Seat Reservation & Admission Queue (Core Value) | 0/TBD | Not started | - |
 | 4. Checkout, Payment Saga & Order Issuance | 0/TBD | Not started | - |
