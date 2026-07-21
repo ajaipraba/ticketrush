@@ -1,0 +1,1 @@
+{"content":"Optimistic locking (@Version) recommended for read-heavy availability checks; pessimistic locking (SELECT FOR UPDATE via @Lock(PESSIMISTIC_WRITE)) recommended at final booking commit to serialize writers on the same seat row.","source":"web","provider":"websearch","confidence":"MEDIUM","fetched_at":"2026-07-21T04:50:37.096Z","ttl":86400000,"kind":"web"}

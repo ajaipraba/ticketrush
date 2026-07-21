@@ -1,0 +1,1 @@
+{"content":"SELECT FOR UPDATE SKIP LOCKED (since PG 9.5) lets concurrent seat-booking transactions skip already-locked rows instead of blocking, avoiding pseudo-serialization; useful for 'assign any available seat in section' flows.","source":"web","provider":"websearch","confidence":"MEDIUM","fetched_at":"2026-07-21T04:50:37.414Z","ttl":86400000,"kind":"web"}

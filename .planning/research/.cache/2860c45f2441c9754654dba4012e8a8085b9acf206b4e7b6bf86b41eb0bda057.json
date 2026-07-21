@@ -1,0 +1,1 @@
+{"content":"Spring Boot's spring-boot-docker-compose (developmentOnly scope) auto-detects Postgres/Redis/Kafka containers and wires connection details automatically; services addressed by container/service name on the compose network.","source":"web","provider":"websearch","confidence":"MEDIUM","fetched_at":"2026-07-21T04:50:54.035Z","ttl":86400000,"kind":"web"}

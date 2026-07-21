@@ -1,0 +1,1 @@
+{"content":"Resilience4j 2.2.0+ Spring Boot 3 starter provides CircuitBreaker/Retry/RateLimiter/Bulkhead/TimeLimiter as composable annotations with Actuator visibility; the modern replacement for Netflix Hystrix (which is EOL).","source":"web","provider":"websearch","confidence":"MEDIUM","fetched_at":"2026-07-21T04:50:53.235Z","ttl":86400000,"kind":"web"}

@@ -1,0 +1,1 @@
+{"content":"2026 default Java test stack: JUnit 5(/6) + Mockito 5 (MockitoExtension, strict stubs) + AssertJ + Testcontainers (~1.21.x) with @DynamicPropertySource wiring real Postgres/Kafka/Redis containers instead of H2/embedded fakes.","source":"web","provider":"websearch","confidence":"MEDIUM","fetched_at":"2026-07-21T04:50:53.868Z","ttl":86400000,"kind":"web"}
